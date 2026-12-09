@@ -5,8 +5,8 @@ advancement revoke @s only improved_happy_ghast:player_interaction
 tag @s add improved_happy_ghast.player
 
 # Switch all toggles
-execute positioned ~ ~-1 ~ \
-    as @e[type=minecraft:happy_ghast,distance=..10,sort=nearest,limit=1] \
+execute on vehicle \
+    if entity @s[type=minecraft:happy_ghast] \
     at @s \
     run function improved_happy_ghast:toggle/all
 

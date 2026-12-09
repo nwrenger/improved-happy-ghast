@@ -36,7 +36,7 @@ From here you can enable/disable various features and adjust their settings. The
 
 ## Usage
 
-The above-mentioned improvements can be done by **right-clicking** the Happy Ghast with **certain items** in the **mainhand** of the player. As a confirmation, the player will see particles and hear a subtle sound cue. To **revert** these changes, just repeat the mentioned steps again.
+The above-mentioned improvements can be done by **right-clicking** and hereby **mounting** the Happy Ghast with **certain items** in the **mainhand** of the player. As a confirmation, the player will see particles and hear a subtle sound cue. To **revert** these changes, just repeat the mentioned steps again.
 
 ## Behavior Adjustments
 
